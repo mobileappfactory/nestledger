@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NestLedger Support and Privacy</title>
+  <meta name="description" content="NestLedger support, privacy policy, terms and practical home maintenance disclaimer.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f3ef;
+      --panel: #ffffff;
+      --text: #252826;
+      --muted: #676c68;
+      --line: #ddd9cf;
+      --accent: #3d6d5c;
+      --warn: #9f5a42;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111411;
+        --panel: #1b1f1b;
+        --text: #f2f0ea;
+        --muted: #b8b2a8;
+        --line: #30362f;
+        --accent: #8db8a7;
+        --warn: #dfab94;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.56 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    header { margin-bottom: 36px; }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(36px, 7vw, 64px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      letter-spacing: 0;
+    }
+
+    p { margin: 0 0 14px; }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 19px;
+      max-width: 680px;
+    }
+
+    section {
+      border-top: 1px solid var(--line);
+      padding: 26px 0;
+    }
+
+    .notice {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      color: var(--muted);
+    }
+
+    .warning { color: var(--warn); }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li + li { margin-top: 8px; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NestLedger</h1>
+      <p class="tagline">Private home maintenance records for tasks, appliances, warranties, receipts and service history.</p>
+    </header>
+
+    <section>
+      <h2>Support</h2>
+      <p>For help with NestLedger, contact <a href="mailto:appfactory.support@gmail.com">appfactory.support@gmail.com</a>.</p>
+      <p>Include your device model, iOS or iPadOS version, NestLedger version and a short description of the issue.</p>
+    </section>
+
+    <section>
+      <h2>Privacy Policy</h2>
+      <p>NestLedger is designed as a private, local-first home maintenance tracker. It works without a required account, backend home-data server, advertising SDK, external home API or AI service.</p>
+      <ul>
+        <li>Homes, rooms, maintenance tasks, appliance details, warranties, checklist steps, notes, completion history, costs, contractor names and attachments are stored locally on device.</li>
+        <li>Optional iCloud sync uses the user's personal iCloud account. AppFactory does not operate a separate sync server for home records.</li>
+        <li>Local notifications are scheduled on device for maintenance tasks and warranty expirations only after permission is granted.</li>
+        <li>Photo library, camera and document scanning access are requested only when the user chooses to attach photos, receipts, warranty cards, labels or manuals.</li>
+        <li>Face ID lock is handled by iOS. NestLedger does not receive or store biometric data.</li>
+        <li>PDF reports, CSV exports and local backup files are generated only when the user chooses to export them.</li>
+        <li>In-app purchases are processed by Apple and entitlement status is managed through RevenueCat. Home maintenance records are not sent to RevenueCat.</li>
+        <li>NestLedger does not sell data, use third-party advertising, or track users across apps and websites.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Terms</h2>
+      <p>NestLedger uses Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard End User License Agreement</a>.</p>
+    </section>
+
+    <section>
+      <h2>Practical Disclaimer</h2>
+      <div class="notice">
+        <p class="warning">NestLedger helps organize maintenance reminders and records. It does not replace professional inspection, manufacturer instructions, warranty terms or safety guidance.</p>
+        <p>Users are responsible for verifying critical safety tasks, service intervals, local code requirements and professional service needs.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Effective date: June 7, 2026</p>
+      <p>Copyright 2026 AppFactory. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
